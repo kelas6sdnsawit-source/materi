@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petualangan Literasi – Persiapan TKA Bahasa Indonesia Kelas 6</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b2a6f;--blue:#1d5fd6;--sky:#e3f1ff;--sky2:#bfe0ff;--yel:#ffc928;--yel2:#fff4c7;--ink:#15264d;--ok:#1a9a55;--bad:#d64545;--bg:#f5faff;--card:#fff;--fs:17px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Nunito,system-ui,sans-serif;font-size:var(--fs);line-height:1.65;color:var(--ink);background:var(--bg)}
+h1,h2,h3,.bal{font-family:'Baloo 2',Nunito,system-ui,sans-serif;line-height:1.2;margin:0}
+button{font:inherit;cursor:pointer}
+#bar{position:fixed;top:0;left:0;height:6px;width:0;background:linear-gradient(90deg,var(--yel),#ff9f1c);z-index:50;transition:width .15s}
+header{position:sticky;top:0;z-index:40;background:var(--navy);color:#fff;display:flex;gap:8px;align-items:center;padding:10px 14px;flex-wrap:wrap}
+header .logo{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:1.1rem;color:var(--yel);margin-right:auto;white-space:nowrap}
+.hb{background:var(--blue);color:#fff;border:0;border-radius:12px;padding:7px 12px;font-weight:800}
+.hb:hover{background:#2f78f0}.hb.on{background:var(--yel);color:var(--navy)}
+#q{padding:8px 12px;border-radius:12px;border:2px solid var(--sky2);width:190px;font:inherit}
+#res{position:fixed;top:60px;right:12px;left:12px;max-width:520px;margin-left:auto;background:#fff;color:var(--ink);border-radius:16px;box-shadow:0 10px 40px #0004;max-height:60vh;overflow:auto;display:none;z-index:60}
+#res a{display:block;padding:10px 14px;border-bottom:1px solid var(--sky);cursor:pointer;text-decoration:none;color:inherit}
+#res a:hover{background:var(--sky)}#res small{color:var(--blue);font-weight:800}
+.wrap{display:flex;max-width:1200px;margin:0 auto;gap:20px;padding:18px 14px}
+nav{width:260px;flex:none;position:sticky;top:76px;align-self:flex-start;background:var(--card);border-radius:20px;padding:12px;box-shadow:0 4px 18px #1d5fd622;max-height:calc(100vh - 96px);overflow:auto}
+nav h3{font-size:1rem;color:var(--blue);padding:4px 8px}
+nav a{display:flex;gap:8px;align-items:center;padding:9px 10px;border-radius:12px;cursor:pointer;font-weight:700;font-size:.93rem}
+nav a:hover{background:var(--sky)}nav a.act{background:var(--blue);color:#fff}
+nav .done{margin-left:auto;color:var(--ok);font-weight:800}nav a.act .done{color:var(--yel)}
+.pg{height:8px;background:var(--sky2);border-radius:9px;margin:8px;overflow:hidden}.pg i{display:block;height:100%;background:var(--yel);width:0}
+main{flex:1;min-width:0}
+#menuBtn{display:none}
+.hero{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;border-radius:28px;padding:28px;display:grid;grid-template-columns:1.1fr .9fr;gap:14px;align-items:center;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(2rem,6vw,3.6rem);color:var(--yel);letter-spacing:1px}
+.hero h2{font-size:clamp(1.1rem,3vw,1.6rem);font-weight:700;margin:6px 0 12px}
+.badge{display:inline-block;background:#ffffff22;border-radius:999px;padding:4px 14px;font-weight:800;margin:2px 4px 2px 0}
+.big{background:var(--yel);color:var(--navy);border:0;border-radius:999px;padding:12px 28px;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:1.3rem;margin-top:14px;box-shadow:0 6px 0 #c99a00}
+.big:active{transform:translateY(3px);box-shadow:0 3px 0 #c99a00}
+.card{background:var(--card);border-radius:22px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 16px #1d5fd61f;border-left:8px solid var(--blue)}
+.card h3{color:var(--navy);font-size:1.3rem;margin-bottom:8px}
+.card:nth-of-type(3n+2){border-left-color:var(--yel)}
+.goal{background:var(--yel2);border-left-color:var(--yel)!important}
+.ch{background:linear-gradient(120deg,var(--sky),#fff);border-radius:24px;padding:18px 22px;display:flex;gap:14px;align-items:center;border:3px dashed var(--sky2)}
+.ch .em{font-size:3rem}.ch small{color:var(--blue);font-weight:800;letter-spacing:1px}.ch h2{font-size:1.7rem;color:var(--navy)}
+.key{background:var(--yel2);border:2px solid var(--yel);border-radius:14px;padding:8px 14px;margin:10px 0;font-weight:700}
+.key:before{content:"💡 Kata penting: ";color:#9a6b00}
+.sum{background:var(--navy);color:#fff;border-radius:22px;padding:16px 20px;margin:18px 0}.sum h3{color:var(--yel)}
+.ex{background:var(--sky);border-radius:12px;padding:6px 14px;margin:8px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;display:block;overflow-x:auto}
+th,td{border:1px solid var(--sky2);padding:7px 10px;text-align:left}th{background:var(--blue);color:#fff}tr:nth-child(even) td{background:var(--sky)}
+ul,ol{padding-left:22px;margin:6px 0}li{margin:3px 0}
+blockquote{margin:8px 0;background:var(--sky);border-left:6px solid var(--blue);border-radius:12px;padding:10px 14px}
+.qcard{background:#fff;border:3px solid var(--sky2);border-radius:20px;padding:14px 16px;margin:14px 0}
+.qcard .tag{display:inline-block;background:var(--yel);color:var(--navy);font-weight:800;border-radius:999px;padding:2px 12px;margin-bottom:6px;font-size:.9rem}
+.opts label{display:block;margin:7px 0;border:2px solid var(--sky2);border-radius:14px;padding:9px 12px;cursor:pointer}
+.opts label:hover{background:var(--sky)}.opts input{margin-right:8px;accent-color:var(--blue)}
+.opts label.ok{background:#d9f7e6;border-color:var(--ok)}.opts label.no{background:#ffe0e0;border-color:var(--bad)}
+.btn{background:var(--blue);color:#fff;border:0;border-radius:14px;padding:10px 20px;font-weight:800;margin-top:6px;box-shadow:0 4px 0 var(--navy)}
+.btn.y{background:var(--yel);color:var(--navy);box-shadow:0 4px 0 #c99a00}.btn:active{transform:translateY(2px)}
+.fb{margin-top:10px}.fb .v{font-weight:800;font-size:1.1rem;border-radius:12px;padding:8px 12px}
+.fb .good{background:#d9f7e6;color:var(--ok)}.fb .bad{background:#ffe0e0;color:var(--bad)}
+.fb .pb{background:var(--yel2);border-radius:12px;padding:8px 12px;margin-top:6px}
+.pn{display:flex;justify-content:space-between;gap:10px;margin:26px 0}
+.score{text-align:center;font-size:1.2rem}.score .n{font-family:'Baloo 2';font-size:4rem;color:var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:16px 0}
+.tile{background:#fff;border-radius:18px;padding:14px;cursor:pointer;border:3px solid var(--sky2);font-weight:800;text-align:left}
+.tile:hover{border-color:var(--yel);transform:translateY(-3px)}.tile .em{font-size:2rem;display:block}.tile small{color:var(--blue)}
+.motto{background:linear-gradient(120deg,var(--yel),#ffe27a);color:var(--navy);border-radius:26px;padding:22px;text-align:center;font-family:'Baloo 2';font-weight:800;font-size:clamp(1.5rem,5vw,2.5rem);margin:16px 0}
+body.read{--bg:#fbf6e9;--fs:20px}body.read nav,body.read .hero svg{display:none}body.read .wrap{max-width:820px}body.read .card{box-shadow:none;border:2px solid #e6dcc0}
+@media(max-width:860px){nav{position:fixed;left:0;top:0;bottom:0;max-height:none;border-radius:0 20px 20px 0;z-index:70;transform:translateX(-105%);transition:.25s;width:280px;padding-top:70px}nav.open{transform:none}#menuBtn{display:inline-block}.hero{grid-template-columns:1fr}#q{width:130px}}
+@media print{header,nav,#bar,.pn,.btn,.big,#res{display:none!important}.wrap{display:block;padding:0}.card,.qcard{box-shadow:none;break-inside:avoid}body{background:#fff}.hero{color:#000;background:#fff}.hero h1{color:#000}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header>
+<button class="hb" id="menuBtn" onclick="document.querySelector('nav').classList.toggle('open')">☰ Menu</button>
+<span class="logo">📚 Petualangan Literasi</span>
+<input id="q" type="search" placeholder="🔍 Cari materi...">
+<button class="hb" onclick="go('home')">🏠 Beranda</button>
+<button class="hb" id="rd" onclick="toggleRead()">📖 Mode Baca</button>
+<button class="hb" onclick="window.print()">🖨️ Cetak</button>
+</header>
+<div id="res"></div>
+<div class="wrap"><nav id="nav"></nav><main id="main"></main></div>
+
+<script>
+const L=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+const O=a=>'<ol>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ol>';
+const K=t=>'<div class="key">'+t+'</div>';
+const T=(h,r)=>'<table><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+r.map(x=>'<tr>'+x.map(y=>'<td>'+y+'</td>').join('')+'</tr>').join('')+'</table>';
+const EX=t=>'<div class="ex">'+t+'</div>';
+
+/* ===== SOAL ===== */
+const DIMAS='"Pada suatu pagi, Dimas menemukan dompet di halaman sekolah. Ia melihat beberapa lembar uang dan sebuah kartu identitas di dalamnya. Dimas segera membawa dompet tersebut ke ruang guru. Setelah mengetahui pemiliknya, guru memanggil siswa yang kehilangan dompet. Pemilik dompet merasa senang dan berterima kasih kepada Dimas."';
+const QS={
+c1:{c:'"Petani menanam padi di sawah menggunakan bibit unggul."',q:'Kata yang termasuk kosakata khusus bidang pertanian adalah ....',o:['Menggunakan','Petani','Bibit','Di'],k:2,p:'Bibit merupakan kosakata khusus dalam bidang pertanian karena berhubungan dengan bahan tanaman yang akan ditanam dan dikembangkan. Kata "di" merupakan kata depan, sedangkan "menggunakan" merupakan kata kerja umum.'},
+c2:{c:'"Rina dikenal sebagai anak yang ringan tangan membantu tetangganya."',q:'Makna ungkapan ringan tangan pada kalimat tersebut adalah ....',o:['Suka memukul orang lain.','Suka membantu orang lain.','Memiliki tangan yang kecil.','Tidak suka bekerja.'],k:1,p:'Ungkapan ringan tangan memiliki makna sesuai konteks kalimat. Dalam kalimat tersebut, Rina digambarkan senang membantu tetangganya.'},
+c3:{c:'"Hewan ini hidup di air. Tubuhnya dilindungi sisik. Ia bernapas menggunakan insang dan bergerak dengan sirip."',q:'Hewan yang dimaksud adalah ....',o:['Kucing','Burung','Ikan','Kupu-kupu'],k:2,p:'Petunjuk dalam teks adalah: hidup di air, memiliki sisik, bernapas menggunakan insang, dan bergerak menggunakan sirip. Seluruh ciri tersebut merupakan karakteristik ikan.'},
+c4:{c:'"Sekolah mengadakan kegiatan Jumat Bersih setiap minggu. Kegiatan tersebut melibatkan seluruh siswa dan guru. Mereka membersihkan kelas, halaman, serta taman sekolah. Sampah dikumpulkan dan dipisahkan berdasarkan jenisnya. Kegiatan ini bertujuan menciptakan lingkungan sekolah yang bersih, sehat, dan nyaman."',q:'Informasi yang paling tepat untuk dijadikan ikhtisar adalah ....',o:['Siswa membersihkan kelas setiap hari.','Jumat Bersih merupakan kegiatan menjaga kebersihan lingkungan sekolah yang melibatkan siswa dan guru.','Sampah sekolah hanya berasal dari halaman.','Guru bertugas membersihkan seluruh taman.'],k:1,p:'Pilihan B mencakup informasi utama dari bacaan, yaitu kegiatan Jumat Bersih, pihak yang terlibat, dan tujuan kegiatan. Pilihan lainnya hanya menyebutkan sebagian informasi atau tidak sesuai dengan isi teks.'},
+c5:{c:'"SD Harapan mengadakan kegiatan penanaman pohon pada hari Sabtu. Kegiatan tersebut diikuti oleh 120 siswa dan 15 guru. Mereka menanam berbagai jenis pohon di halaman sekolah. Kepala sekolah menjelaskan bahwa kegiatan tersebut bertujuan meningkatkan kepedulian terhadap lingkungan."',q:'Berapa jumlah siswa yang mengikuti kegiatan tersebut?',o:['100 siswa','110 siswa','120 siswa','135 siswa'],k:2,p:'Informasi tersebut terdapat secara langsung dalam kalimat kedua, yaitu kegiatan diikuti oleh 120 siswa dan 15 guru. Pertanyaan hanya menanyakan jumlah siswa, bukan jumlah seluruh peserta.'},
+c6:{c:'"Hutan memiliki peran penting bagi kehidupan. Pepohonan menghasilkan oksigen yang dibutuhkan manusia dan hewan. Hutan juga menjadi tempat tinggal berbagai jenis satwa. Selain itu, akar pohon membantu menyerap air hujan sehingga mengurangi risiko banjir."',q:'Ide pokok paragraf tersebut adalah ....',o:['Hutan merupakan tempat tinggal satwa.','Akar pohon menyerap air hujan.','Hutan memiliki peran penting bagi kehidupan.','Pepohonan menghasilkan oksigen.'],k:2,p:'Seluruh kalimat penjelas membahas manfaat hutan bagi kehidupan. Oleh karena itu, ide pokoknya adalah hutan memiliki peran penting bagi kehidupan.'},
+c7:{c:DIMAS,q:'Watak Dimas dalam cerita tersebut adalah ....',o:['Pemarah','Jujur','Sombong','Pemalas'],k:1,p:'Dimas tidak mengambil uang yang ditemukan. Ia menyerahkan dompet kepada guru agar dapat dikembalikan kepada pemiliknya. Tindakan tersebut menunjukkan perilaku jujur dan bertanggung jawab.'},
+c8:{c:DIMAS,q:'Amanat yang paling tepat dari cerita tersebut adalah ....',o:['Barang temuan boleh dimiliki.','Kita harus menyimpan barang milik orang lain.','Kita harus mengembalikan barang yang bukan milik kita.','Menemukan uang merupakan keberuntungan.'],k:2,p:'Amanat cerita adalah pesan moral yang dapat diterapkan dalam kehidupan sehari-hari. Sikap Dimas menunjukkan bahwa barang milik orang lain harus dikembalikan kepada pemiliknya.'},
+c9:{c:'"Pada awalnya, Sinta merasa takut berbicara di depan kelas. Ia selalu menundukkan kepala ketika diminta menjelaskan hasil pekerjaannya. Guru kemudian memberikan kesempatan kepada Sinta untuk berlatih berbicara setiap minggu. Teman-temannya juga memberikan dukungan. Setelah beberapa bulan, Sinta mulai berani menyampaikan pendapat dan menjelaskan tugas di depan kelas."',q:'Perubahan karakter Sinta adalah ....',o:['Dari rajin menjadi malas.','Dari pemalu menjadi lebih percaya diri.','Dari berani menjadi takut.','Dari sombong menjadi pendiam.'],k:1,p:'Pada awal cerita, Sinta takut berbicara di depan kelas. Setelah mendapatkan latihan dan dukungan, ia menjadi lebih berani. Hal ini menunjukkan perubahan karakter dari kurang percaya diri menjadi percaya diri.'},
+c10:{c:'"Pak Budi dikenal sebagai orang yang rendah hati meskipun memiliki banyak kekayaan."',q:'Makna ungkapan rendah hati adalah ....',o:['Tidak memiliki harta.','Tidak suka berbicara.','Tidak sombong.','Suka menyendiri.'],k:2,p:'Rendah hati merupakan ungkapan yang menggambarkan seseorang yang tidak menyombongkan diri meskipun memiliki kelebihan.'},
+c11:{c:'"Dalam sebuah cerita, siswa bekerja sama membersihkan lingkungan sekolah. Mereka membagi tugas untuk menyapu halaman, membersihkan kelas, dan merapikan taman."',q:'Perilaku tersebut paling tepat diterapkan dalam kehidupan sehari-hari karena ....',o:['Pekerjaan menjadi lebih berat.','Kerja sama dapat meringankan pekerjaan.','Setiap siswa harus bekerja sendiri.','Kebersihan hanya tanggung jawab guru.'],k:1,p:'Kerja sama merupakan perilaku positif yang dapat diterapkan dalam kehidupan sehari-hari. Dengan pembagian tugas, pekerjaan menjadi lebih ringan dan cepat diselesaikan.'},
+c12:{c:'1. Hujan deras mengguyur desa selama beberapa jam.<br>2. Saluran air tersumbat oleh sampah.<br>3. Air meluap ke jalan dan rumah penduduk.<br>4. Warga membersihkan saluran air setelah banjir.',q:'Hubungan sebab dan akibat yang paling tepat adalah ....',o:['Warga membersihkan saluran air menyebabkan hujan deras.','Hujan deras dan saluran tersumbat menyebabkan air meluap.','Air meluap menyebabkan saluran air tersumbat sebelum hujan.','Sampah menyebabkan warga tidak membersihkan rumah.'],k:1,p:'Hujan deras meningkatkan jumlah air. Saluran yang tersumbat menghambat aliran air sehingga air meluap ke jalan dan rumah penduduk. Pilihan B menunjukkan hubungan sebab dan akibat yang logis.'},
+c13:{c:'"Rani melihat seorang nenek kesulitan membawa barang belanjaan. Tanpa diminta, Rani membantu membawakan barang tersebut sampai ke rumah nenek. Nenek merasa sangat terbantu dan mengucapkan terima kasih."',q:'Perasaan yang paling tepat muncul setelah membaca cerita tersebut adalah ....',o:['Marah karena Rani membantu nenek.','Kagum terhadap kepedulian Rani.','Takut kepada nenek.','Kecewa terhadap tindakan Rani.'],k:1,p:'Rani menunjukkan kepedulian terhadap orang lain. Perilaku tersebut merupakan tindakan terpuji sehingga pembaca dapat merasa kagum.'}
+};
+/* BAB VI */
+const TX=[
+{t:'Teks 1 – Teks Informasi',j:'Pentingnya Menjaga Kebersihan Sungai',b:['Sungai merupakan sumber air bagi kehidupan masyarakat. Air sungai digunakan untuk berbagai kebutuhan. Namun, kebersihan sungai harus selalu dijaga.','Sebagian masyarakat masih membuang sampah ke sungai. Kebiasaan tersebut dapat menyebabkan pencemaran air. Sampah yang menumpuk juga dapat menghambat aliran sungai. Akibatnya, air dapat meluap ketika hujan deras.','Untuk mengatasi masalah tersebut, masyarakat perlu bekerja sama. Warga dapat membersihkan sungai secara berkala. Mereka juga harus membuang sampah pada tempatnya. Pemerintah dapat menyediakan tempat sampah dan memberikan penyuluhan tentang lingkungan.','Selain itu, anak-anak perlu belajar menjaga kebersihan sejak dini. Mereka dapat memulai dari lingkungan rumah dan sekolah. Kebiasaan sederhana tersebut akan memberikan dampak positif bagi lingkungan.','Sungai yang bersih memberikan manfaat bagi manusia, hewan, dan tumbuhan. Oleh karena itu, menjaga kebersihan sungai merupakan tanggung jawab bersama.']},
+{t:'Teks 2 – Teks Fiksi',j:'Sepeda untuk Sahabat',b:['Namaku Ardi. Aku memiliki seorang sahabat bernama Bima. Kami selalu berangkat sekolah bersama. Rumah Bima cukup jauh dari sekolah. Setiap pagi, ia berjalan kaki melewati jalan desa.','Suatu hari, aku melihat Bima datang terlambat. Ia tampak kelelahan. Aku bertanya tentang keadaannya. Bima menjelaskan bahwa sepatunya rusak sehingga ia harus berjalan lebih lambat.','Aku ingin membantunya. Namun, aku tidak memiliki uang yang cukup untuk membeli sepatu baru. Aku kemudian menceritakan keadaan Bima kepada teman-teman sekelas.','Kami sepakat mengumpulkan uang secara sukarela. Setiap anak memberikan bantuan sesuai kemampuannya. Uang yang terkumpul kemudian kami gunakan untuk membeli sepatu baru.','Keesokan harinya, kami memberikan sepatu tersebut kepada Bima. Ia terlihat sangat terharu. Matanya berkaca-kaca ketika menerima hadiah itu.','Bima mengucapkan terima kasih kepada kami. Sejak saat itu, kami semakin memahami arti persahabatan. Persahabatan bukan hanya tentang bermain bersama, tetapi juga saling membantu ketika menghadapi kesulitan.']},
+{t:'Teks 3 – Teks Informasi',j:'Manfaat Membaca Buku',b:['Membaca buku merupakan kegiatan yang bermanfaat bagi peserta didik. Melalui kegiatan membaca, seseorang dapat memperoleh pengetahuan baru. Buku juga membantu pembaca mengenal berbagai tempat, budaya, dan peristiwa.','Kebiasaan membaca dapat meningkatkan kemampuan berbahasa. Seseorang akan mengenal banyak kosakata baru. Ia juga dapat belajar menyusun kalimat dengan baik. Selain itu, membaca membantu melatih konsentrasi.','Sekolah dapat menyediakan perpustakaan yang nyaman. Guru juga dapat mengajak siswa membaca sebelum pembelajaran dimulai. Kegiatan tersebut dapat dilakukan secara rutin.','Orang tua memiliki peran penting dalam membangun kebiasaan membaca. Mereka dapat menyediakan buku bacaan sesuai usia anak. Orang tua juga dapat mendampingi anak ketika membaca.','Dengan kebiasaan membaca, anak akan semakin mudah memahami informasi. Oleh sebab itu, membaca perlu menjadi kegiatan yang menyenangkan dalam kehidupan sehari-hari.']}];
+const P=[
+[0,'Soal 1 – Informasi Tersurat','Apa penyebab pencemaran air sungai berdasarkan teks?',['Masyarakat menanam pohon.','Masyarakat membuang sampah ke sungai.','Pemerintah menyediakan tempat sampah.','Warga membersihkan sungai.'],1,'Paragraf kedua menjelaskan bahwa sebagian masyarakat masih membuang sampah ke sungai. Kebiasaan tersebut menyebabkan pencemaran air.'],
+[0,'Soal 2 – Ide Pokok','Ide pokok keseluruhan teks adalah ....',['Sungai hanya digunakan untuk kebutuhan rumah tangga.','Kebersihan sungai harus dijaga bersama.','Anak-anak harus membersihkan sungai setiap hari.','Pemerintah harus membersihkan seluruh sungai.'],1,'Seluruh paragraf menjelaskan pentingnya menjaga kebersihan sungai dan peran berbagai pihak. Oleh karena itu, gagasan utamanya adalah kebersihan sungai harus dijaga bersama.'],
+[0,'Soal 3 – Informasi Inferensial','Mengapa anak-anak perlu belajar menjaga kebersihan sejak dini?',['Agar dapat bermain di sungai.','Agar terbiasa menjaga lingkungan hingga dewasa.','Agar tidak perlu membersihkan rumah.','Agar dapat menggantikan tugas pemerintah.'],1,'Teks menjelaskan bahwa anak-anak perlu belajar menjaga kebersihan sejak dini dan memulai dari rumah serta sekolah. Dapat disimpulkan bahwa kebiasaan menjaga lingkungan perlu dibangun sejak kecil agar menjadi perilaku yang terus dilakukan.'],
+[0,'Soal 4 – Hubungan Sebab Akibat','Apa akibat sampah yang menumpuk di sungai?',['Air menjadi lebih bersih.','Aliran sungai menjadi lancar.','Aliran sungai terhambat dan air dapat meluap.','Jumlah ikan selalu bertambah.'],2,'Sampah yang menumpuk menghambat aliran air. Ketika hujan deras, air dapat meluap dan menyebabkan banjir.'],
+[0,'Soal 5 – Evaluasi','Tindakan paling tepat yang dapat dilakukan siswa untuk mendukung isi teks adalah ....',['Membuang sampah ke selokan.','Mengurangi penggunaan tempat sampah.','Membiasakan membuang sampah pada tempatnya.','Membiarkan lingkungan sekolah kotor.'],2,'Membuang sampah pada tempatnya merupakan tindakan nyata untuk menjaga kebersihan lingkungan sesuai pesan teks.'],
+[1,'Soal 6 – Tokoh dan Watak','Watak Ardi dalam cerita tersebut adalah ....',['Egois.','Peduli.','Pemarah.','Sombong.'],1,'Ardi memperhatikan keadaan Bima dan berusaha mencari cara untuk membantu sahabatnya. Sikap tersebut menunjukkan kepedulian.'],
+[1,'Soal 7 – Sudut Pandang','Sudut pandang yang digunakan dalam cerita adalah ....',['Orang pertama.','Orang kedua.','Orang ketiga serbatahu.','Orang ketiga pengamat.'],0,'Cerita menggunakan kata "aku" sebagai tokoh yang menceritakan peristiwa. Hal ini menunjukkan sudut pandang orang pertama.'],
+[1,'Soal 8 – Amanat','Amanat yang tepat dari cerita tersebut adalah ....',['Kita harus selalu memberikan hadiah kepada teman.','Persahabatan harus didasari sikap saling membantu.','Kita tidak boleh memiliki sahabat.','Setiap masalah harus diselesaikan sendiri.'],1,'Ardi dan teman-temannya membantu Bima ketika mengalami kesulitan. Pesan yang disampaikan adalah pentingnya kepedulian dan tolong-menolong.'],
+[1,'Soal 9 – Perubahan Karakter','Perubahan yang terjadi pada hubungan Ardi dan Bima adalah ....',['Semakin menjauh.','Menjadi saling bermusuhan.','Semakin memahami arti persahabatan.','Tidak lagi berangkat bersama.'],2,'Pada akhir cerita, Ardi dan teman-temannya semakin memahami bahwa persahabatan tidak hanya tentang bermain, tetapi juga saling membantu.'],
+[1,'Soal 10 – Respons Emosional','Perasaan yang paling tepat muncul ketika membaca bagian Bima menerima sepatu adalah ....',['Terharu dan bahagia.','Marah dan kecewa.','Takut dan khawatir.','Bingung dan kesal.'],0,'Bima merasa terharu ketika menerima sepatu dari teman-temannya. Pembaca juga dapat merasakan kebahagiaan karena melihat tindakan saling membantu.'],
+[2,'Soal 11','Manfaat membaca yang disebutkan dalam teks adalah ....',['Mengurangi kemampuan berbahasa.','Meningkatkan pengetahuan dan kosakata.','Menghilangkan kebutuhan belajar.','Membuat seseorang tidak membutuhkan guru.'],1,'Teks menjelaskan bahwa membaca membantu memperoleh pengetahuan dan mengenal kosakata baru.'],
+[2,'Soal 12','Siapa yang memiliki peran dalam membangun kebiasaan membaca anak?',['Hanya kepala sekolah.','Hanya teman bermain.','Guru dan orang tua.','Hanya petugas perpustakaan.'],2,'Paragraf ketiga menjelaskan peran sekolah dan guru, sedangkan paragraf keempat menjelaskan peran orang tua.'],
+[2,'Soal 13','Simpulan yang tepat dari teks adalah ....',['Membaca hanya diperlukan ketika ujian.','Membaca merupakan kebiasaan yang memberikan banyak manfaat.','Anak-anak tidak perlu membaca buku di rumah.','Perpustakaan tidak diperlukan di sekolah.'],1,'Seluruh teks menjelaskan berbagai manfaat membaca bagi pengetahuan, kemampuan berbahasa, dan konsentrasi. Oleh karena itu, membaca merupakan kebiasaan yang bermanfaat.'],
+[2,'Soal 14','Pernyataan berikut yang merupakan opini adalah ....',['Sekolah dapat menyediakan perpustakaan.','Membaca buku merupakan kegiatan yang paling menyenangkan.','Guru mengajak siswa membaca.','Orang tua menyediakan buku bacaan.'],1,'Pernyataan tersebut merupakan pendapat atau penilaian subjektif. Tidak semua orang memiliki pandangan yang sama mengenai kegiatan membaca.'],
+[2,'Soal 15','Tindakan paling sesuai dengan isi teks adalah ....',['Membaca hanya ketika diminta guru.','Menghindari buku bacaan.','Membiasakan membaca secara rutin.','Menggunakan waktu membaca untuk bermain.'],2,'Teks menyarankan agar membaca menjadi kebiasaan sehari-hari. Membaca secara rutin merupakan penerapan langsung dari pesan teks.']
+];
+P.forEach((x,i)=>{QS['p'+(i+1)]={tag:x[1],tx:x[0],q:x[2],o:x[3],k:x[4],p:x[5]}});
+
+/* ===== MATERI ===== */
+const CH=[
+{n:'BAB I',t:'Mengenal TKA Bahasa Indonesia',e:'📘',cards:[
+{t:'A. Pengertian dan Tujuan',h:`<p>TKA Bahasa Indonesia SD/MI berfokus pada keterampilan membaca. Membaca merupakan kemampuan dasar yang membantu peserta didik memperoleh pengetahuan, memahami informasi, berpikir kritis, dan belajar sepanjang hayat.</p><p>Dalam TKA, peserta didik tidak hanya dituntut mampu membaca sebuah teks, tetapi juga memahami isi, menemukan informasi, menyimpulkan maksud penulis, serta memberikan penilaian terhadap informasi yang dibaca.</p><p>Dengan demikian, kemampuan membaca dalam TKA mencakup:</p>`+O(['Memahami informasi yang tertulis secara langsung.','Menemukan hubungan antara informasi.','Menyimpulkan informasi yang tidak dituliskan secara langsung.','Menilai kesesuaian fakta dan gagasan.','Memberikan tanggapan terhadap isi dan bahasa teks.'])},
+{t:'B.1 Teks Informasi',h:`<p>Terdapat dua jenis teks yang digunakan dalam TKA: teks informasi dan teks fiksi.</p><p><b>Teks informasi</b> adalah teks yang menyampaikan fakta, pengetahuan, atau informasi tentang suatu objek maupun peristiwa. Topiknya dapat berasal dari berbagai bidang, baik lokal maupun nasional.</p><b>Contoh topik:</b>`+L(['Lingkungan dan pelestarian alam.','Kesehatan dan pola hidup sehat.','Pendidikan.','Teknologi.','Budaya dan tradisi daerah.','Sejarah.','Hewan dan tumbuhan.','Kegiatan masyarakat.'])+`<b>Ciri-ciri teks informasi:</b>`+O(['Berisi fakta atau informasi.','Menyampaikan pengetahuan kepada pembaca.','Menggunakan bahasa yang jelas.','Memiliki informasi yang dapat ditemukan dalam teks.','Dapat dilengkapi data, contoh, atau penjelasan.'])},
+{t:'B.2 Teks Fiksi',h:`<p><b>Teks fiksi</b> adalah teks berupa cerita rekaan yang dibuat berdasarkan imajinasi atau pengembangan cerita. Dalam matriks TKA, teks fiksi dapat berupa cerita fantasi maupun cerita faktual berbentuk sejarah atau biografi.</p><b>Karakteristik teks fiksi:</b>`+O(['Memiliki latar cerita yang konkret.','Memiliki tokoh dengan karakter yang relatif datar.','Memiliki satu konflik utama.','Memiliki penyelesaian cerita yang tertutup.','Menggunakan alur maju.','Menggunakan sudut pandang orang pertama.'])+`<b>Unsur-unsur cerita yang perlu dipahami:</b>`+L(['<b>Tema:</b> pokok persoalan cerita.','<b>Tokoh:</b> pelaku dalam cerita.','<b>Watak:</b> sifat atau karakter tokoh.','<b>Latar:</b> tempat, waktu, dan suasana.','<b>Alur:</b> rangkaian peristiwa.','<b>Konflik:</b> masalah yang dialami tokoh.','<b>Amanat:</b> pesan yang disampaikan melalui cerita.'])},
+{t:'C. Karakteristik Bahasa dalam Teks TKA',h:`<p>Matriks asesmen memberikan karakteristik sebagai berikut.</p><h3>1. Kosakata</h3>`+L(['Kata dasar.','Kata berimbuhan.','Kata konkret.','Makna denotatif.','Makna konotatif dalam konteks terbatas.'])+`<h3>2. Kalimat</h3>`+L(['Panjang kalimat umumnya 3–7 kata.','Menggunakan pola kalimat dasar SPOK.','Bahasa tulis dapat bercampur dengan bahasa lisan secara terbatas.'])+`<h3>3. Wacana</h3>`+L(['Menggunakan kohesi pengacuan atau referensi.','Menggunakan konjungsi antarparagraf untuk penambahan dan penjelasan.','Panjang teks sekitar 150–200 kata, kecuali teks puisi.'])}],
+sum:'TKA Bahasa Indonesia berfokus pada membaca. Ada dua jenis teks: informasi (berisi fakta) dan fiksi (cerita rekaan). Kamu perlu memahami, menyimpulkan, dan menilai isi teks.'},
+
+{n:'BAB II',t:'Pemahaman Tekstual',e:'🔍',cards:[
+{t:'Kompetensi 1 – Pemahaman Tekstual',h:`<p><b>Pemahaman tekstual</b> adalah kemampuan memahami informasi yang disampaikan secara langsung atau eksplisit dalam teks.</p><p>Peserta didik harus mampu menemukan, mengelompokkan, menyusun ulang, dan menyajikan kembali informasi yang tertulis. Terdapat empat subkompetensi yang harus dikuasai: kosakata, objek, ikhtisar atau bagan, dan informasi tersurat.</p>`},
+{t:'A. Mengidentifikasi Kosakata Umum dan Khusus',h:`<p><b>Kosakata</b> adalah kumpulan kata yang digunakan dalam suatu bahasa untuk menyampaikan makna.</p>`+K('Kata umum • Kata khusus • Kata dasar • Kata berimbuhan • Kata konkret')+`<p><b>a. Kata umum</b> memiliki cakupan makna luas. Contoh: hewan, tumbuhan, kendaraan, makanan, lingkungan.</p><p><b>b. Kata khusus</b> memiliki makna lebih spesifik. Contoh:</p>`+L(['Hewan: kucing, kambing, kelinci.','Tumbuhan: mangga, kelapa, jati.','Kendaraan: sepeda, bus, kereta api.','Makanan: nasi goreng, soto, bakso.'])+`<p><b>c. Kata dasar</b> belum mendapatkan imbuhan. Contoh: baca, tulis, makan, tanam.</p><p><b>d. Kata berimbuhan</b> telah mendapatkan awalan, akhiran, atau gabungan imbuhan. Contoh: baca menjadi membaca; tulis menjadi menulis; tanam menjadi tanaman; bersih menjadi kebersihan.</p><p><b>e. Kata konkret</b> menunjukkan sesuatu yang dapat diamati melalui pancaindra. Contoh: meja, pohon, air, buku, bunga.</p><h3>Makna Denotatif dan Konotatif</h3><p><b>Makna denotatif</b> adalah makna sebenarnya atau makna langsung.</p>`+EX('Ayah membeli buah mangga.<br>Adik meminum air putih.')+`<p><b>Makna konotatif</b> adalah makna tambahan atau makna kiasan.</p>`+EX('Rudi menjadi buah hati keluarganya.')+`<p>Buah hati berarti anak kesayangan, bukan buah yang sebenarnya.</p>`,q:['c1','c2']},
+{t:'B. Mengidentifikasi Objek Berdasarkan Kosakata dalam Teks',h:`<p>Peserta didik harus mampu mengenali objek berdasarkan ciri-ciri atau kosakata yang digunakan penulis. Objek dapat berupa hewan, tumbuhan, benda, tempat, tokoh, dan peristiwa.</p><b>Cara mengerjakan:</b>`+O(['Baca seluruh kalimat.','Temukan kata yang menggambarkan objek.','Perhatikan ciri, fungsi, bentuk, dan kegunaannya.','Cocokkan dengan pilihan jawaban.'])+K('Cari ciri-ciri objek di dalam teks!'),q:['c3']},
+{t:'C. Menyusun Kembali Informasi: Ikhtisar atau Bagan',h:`<p><b>Ikhtisar</b> adalah penyajian kembali isi bacaan secara singkat dengan mempertahankan informasi penting.</p><b>Tujuan membuat ikhtisar:</b>`+L(['Memudahkan memahami isi teks.','Menemukan pokok informasi.','Menghilangkan informasi yang kurang penting.','Menyajikan kembali informasi secara terstruktur.'])+`<b>Langkah membuat ikhtisar:</b>`+O(['Bacalah teks secara keseluruhan.','Tentukan topik utama.','Temukan gagasan pokok setiap paragraf.','Catat informasi penting.','Susun informasi menggunakan kalimat sendiri.','Periksa agar tidak mengubah makna teks.'])+`<p><b>Bagan</b> adalah penyajian informasi dalam bentuk susunan yang teratur sehingga hubungan antarinformasi mudah dipahami. Contoh:</p><div class="ex"><b>Pelestarian Lingkungan</b>`+L(['Menjaga kebersihan:'+L(['Membuang sampah pada tempatnya.','Membersihkan selokan.']),'Menanam pohon:'+L(['Mengurangi polusi.','Menjaga keseimbangan lingkungan.']),'Menghemat air:'+L(['Mematikan keran.','Menggunakan air secukupnya.'])])+'</div>',q:['c4']},
+{t:'D. Mengidentifikasi Informasi Tersurat',h:`<p><b>Informasi tersurat</b> adalah informasi yang disampaikan secara langsung dalam bacaan. Informasi tersebut dapat ditemukan dengan membaca kalimat yang tersedia.</p><b>Pertanyaan yang sering muncul:</b>`+L(['Siapa yang melakukan kegiatan?','Apa yang terjadi?','Kapan peristiwa terjadi?','Di mana kegiatan berlangsung?','Mengapa kegiatan dilakukan?','Bagaimana suatu peristiwa berlangsung?'])+`<p>Gunakan metode <b>5W + 1H</b>:</p>`+T(['Unsur','Pertanyaan'],[['What','Apa yang terjadi?'],['Who','Siapa yang terlibat?'],['When','Kapan terjadi?'],['Where','Di mana terjadi?'],['Why','Mengapa terjadi?'],['How','Bagaimana prosesnya?']]),q:['c5']}],
+sum:'Pemahaman tekstual = memahami informasi yang tertulis langsung. Kenali kata umum/khusus, ciri objek, buat ikhtisar atau bagan, dan temukan informasi tersurat dengan 5W+1H.'},
+
+{n:'BAB III',t:'Pemahaman Inferensial',e:'🧩',cards:[
+{t:'Kompetensi 2 – Pemahaman Inferensial',h:`<p><b>Pemahaman inferensial</b> adalah kemampuan menarik kesimpulan berdasarkan informasi yang tersirat dalam teks.</p><p>Peserta didik harus mampu memahami sesuatu yang tidak disebutkan secara langsung, tetapi dapat diketahui melalui petunjuk dalam bacaan. Kompetensi ini menuntut kemampuan berpikir logis dan menghubungkan beberapa informasi. Terdapat empat bagian: ide pokok, amanat-tokoh-peristiwa-nilai, perubahan, dan ungkapan.</p>`},
+{t:'A. Menyimpulkan Ide Pokok dan Gagasan Pendukung',h:`<p><b>Ide pokok</b> adalah gagasan utama yang menjadi inti pembahasan suatu paragraf. Ide pokok biasanya menjadi dasar pengembangan kalimat-kalimat lainnya.</p><p><b>Gagasan pendukung</b> adalah informasi yang menjelaskan atau memperkuat ide pokok.</p><h3>Contoh paragraf</h3><blockquote>"Menjaga kesehatan tubuh sangat penting. Kita perlu mengonsumsi makanan bergizi. Tubuh juga membutuhkan olahraga secara teratur. Selain itu, tidur yang cukup membantu menjaga kebugaran."</blockquote><p><b>Ide pokok:</b> Menjaga kesehatan tubuh sangat penting.</p><b>Gagasan pendukung:</b>`+L(['Mengonsumsi makanan bergizi.','Berolahraga secara teratur.','Tidur yang cukup.'])+`<b>Cara menentukan ide pokok:</b>`+O(['Baca paragraf secara menyeluruh.','Temukan hal yang paling banyak dibicarakan.','Perhatikan kalimat utama.','Hubungkan kalimat penjelas.','Tentukan inti pembahasan.'])+K('Ide pokok • Gagasan pendukung • Kalimat utama'),q:['c6']},
+{t:'B. Menyimpulkan Amanat, Tokoh, Peristiwa, dan Nilai',h:`<h3>1. Amanat</h3><p><b>Amanat</b> adalah pesan moral yang ingin disampaikan penulis kepada pembaca. Contoh:</p>`+L(['Membantu orang lain merupakan perbuatan baik.','Kita harus menjaga lingkungan.','Kejujuran harus diterapkan dalam kehidupan.','Jangan mudah menyerah menghadapi kesulitan.'])+`<h3>2. Tokoh dan Watak</h3><p><b>Tokoh</b> adalah pelaku dalam cerita. <b>Watak</b> adalah sifat yang dimiliki tokoh.</p>`+T(['Perilaku tokoh','Watak'],[['Membantu teman','Peduli'],['Mengakui kesalahan','Jujur'],['Tidak menyerah','Pantang menyerah'],['Mengambil barang orang lain','Tidak jujur'],['Menepati janji','Bertanggung jawab']])+`<h3>3. Peristiwa</h3><p>Peristiwa adalah kejadian yang dialami tokoh dalam cerita. Dapat berupa:</p>`+L(['Awal kejadian.','Munculnya masalah.','Tindakan tokoh.','Penyelesaian masalah.'])+`<h3>4. Nilai-Nilai dalam Cerita</h3>`+L(['<b>Nilai moral:</b> berkaitan dengan baik dan buruknya perilaku.','<b>Nilai sosial:</b> berkaitan dengan hubungan antarmanusia.','<b>Nilai pendidikan:</b> berkaitan dengan pengetahuan dan pembelajaran.','<b>Nilai budaya:</b> berkaitan dengan kebiasaan dan tradisi masyarakat.']),q:['c7','c8']},
+{t:'C. Menyimpulkan Perubahan Objek, Karakter, dan Latar',h:`<p>Dalam sebuah teks, keadaan objek, karakter tokoh, atau latar dapat mengalami perubahan. Peserta didik harus memahami perubahan tersebut berdasarkan urutan informasi.</p><h3>1. Perubahan Objek</h3>`+L(['Biji menjadi kecambah.','Bunga berkembang menjadi buah.','Air berubah menjadi uap.','Sampah diolah menjadi barang berguna.'])+`<h3>2. Perubahan Karakter</h3>`+L(['Awalnya pemalu, kemudian percaya diri.','Awalnya malas, kemudian rajin.','Awalnya tidak peduli, kemudian menjadi peduli.'])+`<h3>3. Perubahan Latar</h3><p>Latar dapat berubah berdasarkan tempat, waktu, atau suasana.</p>`+L(['Awalnya berada di rumah, kemudian pergi ke sekolah.','Awalnya pagi hari, kemudian sore hari.','Awalnya suasana tegang, kemudian menjadi bahagia.']),q:['c9']},
+{t:'D. Menjelaskan Makna Ungkapan dalam Teks',h:`<p><b>Ungkapan</b> adalah gabungan kata yang memiliki makna tertentu dan sering kali tidak dapat diartikan berdasarkan makna setiap katanya.</p>`+T(['Ungkapan','Makna'],[['Buah hati','Anak kesayangan'],['Keras kepala','Sulit dinasihati'],['Ringan tangan','Suka membantu'],['Besar kepala','Sombong'],['Rendah hati','Tidak sombong'],['Tangan kanan','Orang kepercayaan'],['Panjang tangan','Suka mencuri'],['Naik daun','Sedang terkenal'],['Banting tulang','Bekerja keras'],['Lapang dada','Ikhlas menerima']]),q:['c10']}],
+sum:'Inferensial = menyimpulkan hal yang tersirat. Tentukan ide pokok, amanat, watak tokoh, nilai, perubahan, dan makna ungkapan dari petunjuk di dalam teks.'},
+
+{n:'BAB IV',t:'Evaluasi dan Apresiasi',e:'⭐',cards:[
+{t:'Kompetensi 3 – Evaluasi dan Apresiasi',h:`<p><b>Evaluasi dan apresiasi</b> adalah kemampuan memberikan penilaian terhadap ide, isi, informasi, dan unsur dalam teks. Peserta didik juga diharapkan mampu memberikan tanggapan emosional dan estetis terhadap cerita. Terdapat tiga subkompetensi: relevansi, kesesuaian, dan respons emosional.</p>`},
+{t:'A. Menilai Relevansi Peristiwa dengan Kehidupan Sehari-hari',h:`<p><b>Relevansi</b> adalah hubungan atau kesesuaian antara suatu peristiwa dengan kehidupan nyata. Peserta didik harus mampu menghubungkan peristiwa dalam bacaan dengan pengalaman atau pengetahuan sehari-hari.</p><p><b>Contoh:</b> Dalam cerita, seorang anak membuang sampah pada tempatnya. Perilaku tersebut relevan dengan kehidupan sehari-hari karena setiap orang harus menjaga kebersihan lingkungan.</p><b>Cara menilai relevansi:</b>`+O(['Pahami peristiwa dalam teks.','Temukan tindakan atau masalah yang terjadi.','Hubungkan dengan kehidupan sehari-hari.','Tentukan apakah tindakan tersebut sesuai atau tidak.','Berikan alasan yang logis.']),q:['c11']},
+{t:'B. Menilai Kesesuaian Antarunsur dan Antarinformasi',h:`<h3>1. Kesesuaian Informasi</h3><p>Kesesuaian informasi adalah hubungan yang logis antara satu informasi dengan informasi lainnya. Peserta didik harus dapat membedakan informasi yang sesuai dan tidak sesuai.</p>`+EX('Informasi 1: Semua tumbuhan membutuhkan air untuk hidup.<br>Informasi 2: Tanaman yang tidak mendapatkan air dalam waktu lama dapat layu.')+`<p>Kedua informasi tersebut sesuai karena memiliki hubungan sebab dan akibat.</p><h3>2. Hubungan Sebab dan Akibat</h3><p><b>Sebab</b> adalah sesuatu yang menyebabkan terjadinya peristiwa. <b>Akibat</b> adalah hasil atau dampak dari suatu peristiwa.</p>`+EX('Sebab: Hujan turun dengan deras dan saluran air tersumbat.<br>Akibat: Air meluap dan menyebabkan banjir.')+`<h3>3. Membedakan Fakta dan Opini</h3><p><b>Fakta</b> adalah informasi yang dapat dibuktikan kebenarannya.</p>`+L(['Indonesia memiliki banyak pulau.','Air mendidih pada suhu sekitar 100°C pada tekanan udara normal.','Sekolah memiliki perpustakaan.'])+`<p><b>Opini</b> adalah pendapat atau penilaian seseorang.</p>`+L(['Membaca adalah kegiatan paling menyenangkan.','Sekolah itu merupakan sekolah terbaik.','Matematika adalah pelajaran yang paling sulit.']),q:['c12']},
+{t:'C. Menyimpulkan Respons Emosional terhadap Unsur Teks Fiksi',h:`<p><b>Respons emosional</b> adalah tanggapan perasaan pembaca terhadap tokoh, peristiwa, atau suasana dalam cerita.</p><b>Contoh perasaan:</b> senang, sedih, marah, takut, kagum, terharu, bangga, prihatin.<br><br><b>Cara menentukan respons emosional:</b>`+O(['Pahami kejadian dalam cerita.','Perhatikan tindakan tokoh.','Identifikasi suasana yang dibangun.','Tentukan perasaan yang mungkin muncul.','Berikan alasan berdasarkan isi cerita.']),q:['c13']}],
+sum:'Evaluasi = menilai. Hubungkan cerita dengan kehidupan nyata, periksa sebab-akibat, bedakan fakta dan opini (fakta bisa dibuktikan), dan kenali perasaan yang muncul dari cerita.'},
+
+{n:'BAB V',t:'Strategi Menjawab Soal TKA',e:'🎯',cards:[
+{t:'A. Strategi Membaca Teks',h:`<p>Gunakan langkah berikut:</p>`+O(['Baca judul untuk mengetahui topik.','Baca seluruh paragraf.','Tandai kata-kata penting.','Temukan informasi utama.','Perhatikan hubungan antarparagraf.','Baca pertanyaan dengan teliti.','Temukan bukti jawaban dalam teks.','Pilih jawaban yang paling sesuai.'])},
+{t:'B. Strategi Menghadapi Pilihan Ganda',h:`<p>Perhatikan beberapa hal berikut:</p>`+L(['Jangan menjawab hanya berdasarkan pendapat pribadi.','Gunakan informasi yang tersedia dalam bacaan.','Hindari pilihan yang hanya benar sebagian.','Perhatikan kata seperti <b>paling tepat</b>, <b>kecuali</b>, <b>tidak sesuai</b>, dan <b>berdasarkan teks</b>.','Untuk soal simpulan, pilih jawaban yang mencakup inti informasi.','Untuk soal amanat, pilih pesan yang sesuai dengan perilaku tokoh.'])},
+{t:'C. Kesalahan yang Sering Terjadi',h:T(['Kesalahan','Cara memperbaiki'],[['Tidak membaca teks lengkap','Baca keseluruhan bacaan'],['Salah menentukan ide pokok','Cari inti pembahasan'],['Menyamakan fakta dan opini','Periksa apakah dapat dibuktikan'],['Salah memahami ungkapan','Perhatikan konteks kalimat'],['Menjawab berdasarkan pendapat pribadi','Gunakan bukti dalam teks'],['Tidak memahami hubungan sebab akibat','Perhatikan urutan peristiwa']])}],
+sum:'Baca teks sampai tuntas, cari bukti jawaban di dalam teks, teliti kata kunci soal, dan hindari jawaban yang hanya benar sebagian.'},
+
+{n:'BAB VI',t:'Latihan Soal dan Pembahasan',e:'✏️',quiz:true,cards:[],sum:'Latihan model TKA terdiri dari 3 teks dan 15 soal. Baca teks, cari bukti, lalu periksa jawabanmu.'},
+
+{n:'BAB VII',t:'Rangkuman Kompetensi',e:'🏆',cards:[
+{t:'Ringkasan Kisi-Kisi Belajar TKA',h:T(['Kompetensi','Subkompetensi','Kemampuan yang harus dikuasai'],[['Pemahaman Tekstual','Kosakata','Memahami kata umum dan khusus'],['Pemahaman Tekstual','Objek','Mengenali objek berdasarkan cirinya'],['Pemahaman Tekstual','Ikhtisar','Menyusun informasi dalam bentuk ringkasan atau bagan'],['Pemahaman Tekstual','Informasi tersurat','Menemukan informasi langsung'],['Pemahaman Inferensial','Ide pokok','Menentukan gagasan utama dan pendukung'],['Pemahaman Inferensial','Amanat dan tokoh','Menyimpulkan pesan dan karakter'],['Pemahaman Inferensial','Perubahan','Menentukan perubahan objek, karakter, dan latar'],['Pemahaman Inferensial','Ungkapan','Menafsirkan makna ungkapan'],['Evaluasi dan Apresiasi','Relevansi','Menghubungkan peristiwa dengan kehidupan'],['Evaluasi dan Apresiasi','Kesesuaian','Menilai hubungan informasi dan unsur teks'],['Evaluasi dan Apresiasi','Respons emosional','Menentukan tanggapan perasaan terhadap cerita']])}],
+sum:'Tiga kompetensi utama: Tekstual (menemukan), Inferensial (menyimpulkan), Evaluasi dan Apresiasi (menilai).'},
+
+{n:'BAB VIII',t:'Pesan Penutup',e:'🌟',closing:true,cards:[
+{t:'Penutup dan Penguatan Pembelajaran',h:`<p>Untuk menghadapi TKA Bahasa Indonesia Tahun Ajaran 2026/2027, peserta didik perlu dibiasakan membaca berbagai jenis teks, baik informasi maupun fiksi.</p><p>Pembelajaran hendaknya tidak hanya berfokus pada mengerjakan soal, tetapi juga mengembangkan kemampuan memahami, menghubungkan, menyimpulkan, dan menilai informasi.</p>`},
+{t:'Pesan untuk Peserta Didik',h:`<blockquote>Membaca bukan sekadar melihat dan mengucapkan kata. Membaca berarti memahami, berpikir, menemukan makna, dan mengambil pelajaran dari setiap informasi yang kita baca.</blockquote><p><b>SEMANGAT BELAJAR DAN RAIH PRESTASI TERBAIK DALAM TKA 2026/2027!</b></p>`}],
+sum:'Membaca = memahami, berpikir, menemukan makna, dan mengambil pelajaran.'}
+];
+
+/* ===== STATE ===== */
+const $=s=>document.querySelector(s);
+const st={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let view=st.get('pl_view','home'); if(view!=='home'&&!CH[view])view='home';
+let done=st.get('pl_done',[]); let quiz={i:0,score:0,fin:false,ans:false};
+let best=st.get('pl_best',null);
+
+function qHTML(id,extra){const q=QS[id];return `<div class="qcard" data-id="${id}" ${extra||''}>${q.tag?`<span class="tag">${q.tag}</span>`:`<span class="tag">✏️ Contoh Soal</span>`}${q.c?`<blockquote>${q.c}</blockquote>`:''}<p><b>${q.q}</b></p><div class="opts">${q.o.map((o,i)=>`<label><input type="radio" name="r${id}" value="${i}"> ${'ABCD'[i]}. ${o}</label>`).join('')}</div><button class="btn chk">Periksa Jawaban</button><div class="fb"></div></div>`}
+
+function renderNav(){
+ $('#nav').innerHTML=`<h3>📑 Daftar Isi</h3><a data-v="home" class="${view==='home'?'act':''}">🏠 Beranda</a>`+CH.map((c,i)=>`<a data-v="${i}" class="${view===i?'act':''}">${c.e} ${c.t}${done.includes(i)?'<span class="done">✓</span>':''}</a>`).join('')+`<div class="pg"><i style="width:${done.length/8*100}%"></i></div><small style="padding:0 8px">Bab selesai: ${done.length} dari 8</small>`;
+}
+const HERO=`<svg viewBox="0 0 300 240" width="100%" role="img" aria-label="Ilustrasi anak membaca buku"><circle cx="150" cy="120" r="105" fill="#ffffff22"/><rect x="40" y="170" width="220" height="14" rx="7" fill="#0b2a6f" opacity=".5"/><path d="M60 175 L150 150 L240 175 L240 130 L150 105 L60 130Z" fill="#fff"/><path d="M150 105 V150" stroke="#1d5fd6" stroke-width="3"/><path d="M75 135 L140 115M75 148 L140 128M160 115 L225 135M160 128 L225 148" stroke="#bfe0ff" stroke-width="4"/><circle cx="150" cy="62" r="26" fill="#ffd9b3"/><path d="M124 58 Q150 28 176 58 Q150 44 124 58Z" fill="#3b2a1a"/><circle cx="141" cy="64" r="3" fill="#15264d"/><circle cx="159" cy="64" r="3" fill="#15264d"/><path d="M142 74 Q150 81 158 74" stroke="#15264d" stroke-width="2.5" fill="none"/><path d="M124 100 Q150 88 176 100 L180 112 L120 112Z" fill="#ffc928"/><circle cx="245" cy="55" r="20" fill="#ffc928"/><path d="M238 52 Q245 40 252 52 Q252 62 245 66 Q238 62 238 52Z" fill="#fff4c7"/><rect x="240" y="66" width="10" height="8" rx="2" fill="#c99a00"/><g transform="translate(40 52) rotate(-30)"><rect width="9" height="46" fill="#ffc928"/><path d="M0 46 L4.5 58 L9 46Z" fill="#ffd9b3"/><rect width="9" height="7" fill="#ff7a7a"/></g><g transform="translate(228 150)"><path d="M0 0H34V16Q34 32 17 34Q0 32 0 16Z" fill="#ffc928"/><rect x="12" y="34" width="10" height="12" fill="#c99a00"/><rect x="5" y="46" width="24" height="6" rx="2" fill="#c99a00"/></g></svg>`;
+
+function home(){
+ return `<section class="hero"><div><span class="badge">🏫 SD Negeri Sawit</span><span class="badge">📅 Tahun Ajaran 2026/2027</span><h1>PETUALANGAN LITERASI</h1><h2>Persiapan TKA Bahasa Indonesia Kelas 6 SD</h2><button class="big" onclick="go(0)">🚀 MULAI BELAJAR</button>${best!==null?`<p>Skor terbaik latihanmu: <b>${best}/15</b></p>`:''}${view!=='home'?'':''}</div>${HERO}</section>
+ <div class="card goal"><h3>🎯 Tujuan Pembelajaran</h3>${L(['Memahami informasi yang tertulis langsung dalam teks.','Menyimpulkan hal yang tersirat dan maksud penulis.','Menilai isi teks dan memberi tanggapan terhadap cerita.','Berlatih menjawab soal model TKA dengan strategi yang tepat.'])}</div>
+ <h2 style="color:var(--navy)">📚 Pilih Babmu</h2><div class="grid">${CH.map((c,i)=>`<div class="tile" onclick="go(${i})"><span class="em">${c.e}</span>${c.t}${done.includes(i)?' ✅':''}</div>`).join('')}</div>`;
+}
+function chapter(i){
+ const c=CH[i];
+ let h=`<div class="ch"><span class="em">${c.e}</span><div><h2>${c.t}</h2></div></div>`;
+ if(c.quiz)h+=`<div id="qz"></div>`;
+ else c.cards.forEach(cd=>{h+=`<div class="card"><h3>${cd.t}</h3>${cd.h}${(cd.q||[]).map(id=>qHTML(id)).join('')}</div>`});
+ h+=`<div class="sum"><h3>⭐ Rangkuman ${c.t}</h3><p>${c.sum}</p></div>`;
+ if(c.closing)h+=`<div class="motto">Rajin Membaca, Luas Wawasan, Hebat Prestasi!</div><div class="grid">${[['📖','Rajin membaca setiap hari'],['🧠','Memahami isi bacaan'],['🤔','Berpikir kritis'],['💪','Percaya diri menghadapi TKA']].map(x=>`<div class="card" style="text-align:center;margin:0"><div style="font-size:2.4rem">${x[0]}</div><b>${x[1]}</b></div>`).join('')}</div><p style="text-align:center"><button class="big" onclick="go('home')">🏠 Kembali ke Beranda</button></p>`;
+ h+=`<div class="pn"><button class="btn y" onclick="go(${i===0?"'home'":i-1})">⬅ Sebelumnya</button>${i<7?`<button class="btn y" onclick="go(${i+1})">Selanjutnya ➡</button>`:`<button class="btn y" onclick="go('home')">🏠 Beranda</button>`}</div>`;
+ return h;
+}
+function renderQuiz(){
+ const z=$('#qz');if(!z)return;
+ if(quiz.fin){const pct=Math.round(quiz.score/15*100);z.innerHTML=`<div class="card score"><h3>🎉 Latihan Selesai!</h3><div class="n">${quiz.score}/15</div><p>Nilai: <b>${pct}</b></p><p>${pct>=80?'Hebat sekali! Kamu siap menghadapi TKA!':pct>=60?'Bagus! Pelajari lagi pembahasan agar lebih mantap.':'Jangan menyerah! Baca ulang materi dan coba lagi.'}</p><button class="btn" onclick="resetQuiz()">🔁 Ulangi Latihan</button> <button class="btn y" onclick="go(0)">📘 Belajar dari Awal</button></div>`;return}
+ const i=quiz.i,x=P[i],tx=TX[x[0]];
+ const first=i===0||P[i-1][0]!==x[0];
+ z.innerHTML=`<div class="card"><h3>Soal ${i+1} dari 15</h3><div class="pg" style="margin:6px 0"><i style="width:${i/15*100}%"></i></div><p>Skor sementara: <b>${quiz.score}</b></p></div>
+ <div class="card"><h3>📄 ${tx.t}: ${tx.j}</h3>${tx.b.map(p=>`<p>${p}</p>`).join('')}</div>${qHTML('p'+(i+1),'data-quiz="1"')}`;
+}
+function resetQuiz(){quiz={i:0,score:0,fin:false,ans:false};renderQuiz();window.scrollTo({top:0})}
+
+function render(){
+ renderNav();
+ $('#main').innerHTML=view==='home'?home():chapter(view);
+ if(view===4)renderQuiz();
+ st.set('pl_view',view);upd();
+}
+function go(v){view=v;if(v!=='home'&&v>0&&!done.includes(v-1)&&false){}render();window.scrollTo({top:0});$('#nav').classList.remove('open');$('#res').style.display='none'}
+function markDone(){if(view!=='home'&&!done.includes(view)){done.push(view);st.set('pl_done',done);renderNav()}}
+function upd(){const h=document.documentElement,m=h.scrollHeight-h.clientHeight,p=m>0?h.scrollTop/m:1;$('#bar').style.width=(p*100)+'%';if(view!=='home'&&p>.92)markDone()}
+window.addEventListener('scroll',upd);
+
+document.addEventListener('click',e=>{
+ const a=e.target.closest('nav a');if(a){const v=a.dataset.v;go(v==='home'?'home':+v);return}
+ const b=e.target.closest('.chk');if(b){check(b.closest('.qcard'));return}
+ const nx=e.target.closest('.nxt');if(nx){if(quiz.i>=14){quiz.fin=true;if(best===null||quiz.score>best){best=quiz.score;st.set('pl_best',best)}}else quiz.i++;renderQuiz();$('#qz').scrollIntoView();return}
+});
+function check(card){
+ const id=card.dataset.id,q=QS[id],sel=card.querySelector('input:checked'),fb=card.querySelector('.fb');
+ if(!sel){fb.innerHTML='<div class="v bad">Pilih salah satu jawaban dulu, ya! 😊</div>';return}
+ const v=+sel.value,ok=v===q.k,labs=card.querySelectorAll('.opts label');
+ labs.forEach((l,i)=>{l.querySelector('input').disabled=true;if(i===q.k)l.classList.add('ok');else if(i===v)l.classList.add('no')});
+ card.querySelector('.chk').style.display='none';
+ fb.innerHTML=`<div class="v ${ok?'good':'bad'}">${ok?'✅ Benar! Hebat!':'❌ Belum Tepat. Ayo pelajari pembahasannya.'}</div><div class="pb"><b>Kunci: ${'ABCD'[q.k]}. ${q.o[q.k]}</b><br><b>Pembahasan:</b> ${q.p}</div>`;
+ if(card.dataset.quiz){if(ok)quiz.score++;fb.innerHTML+=`<button class="btn y nxt">${quiz.i>=14?'🏁 Lihat Skor':'Soal Berikutnya ➡'}</button>`}
+}
+function toggleRead(){const on=document.body.classList.toggle('read');$('#rd').classList.toggle('on',on);st.set('pl_read',on)}
+if(st.get('pl_read',false))toggleRead();
+
+/* pencarian */
+const IDX=[];CH.forEach((c,i)=>{const d=document.createElement('div');
+ c.cards.forEach(cd=>{d.innerHTML=cd.h;let t=d.textContent;(cd.q||[]).forEach(id=>{const q=QS[id];t+=' '+(q.c||'').replace(/<[^>]+>/g,' ')+' '+q.q+' '+q.o.join(' ')+' '+q.p});IDX.push({i,t:cd.t,x:t})});
+ if(c.quiz)TX.forEach(x=>IDX.push({i,t:x.t+': '+x.j,x:x.b.join(' ')}));
+ IDX.push({i,t:'Rangkuman '+c.t,x:c.sum})});
+$('#q').addEventListener('input',e=>{const s=e.target.value.trim().toLowerCase(),r=$('#res');
+ if(s.length<2){r.style.display='none';return}
+ const m=IDX.filter(x=>(x.t+' '+x.x).toLowerCase().includes(s)).slice(0,12);
+ r.innerHTML=m.length?m.map(x=>{const k=x.x.toLowerCase().indexOf(s);const sn=k>=0?'…'+x.x.slice(Math.max(0,k-30),k+60).replace(/</g,'&lt;')+'…':'';return `<a data-i="${x.i}" data-t="${x.t.replace(/"/g,'&quot;')}"><small>${CH[x.i].t}</small><br><b>${x.t}</b><br><span style="font-size:.85rem">${sn}</span></a>`}).join(''):'<a>Materi tidak ditemukan. Coba kata lain.</a>';
+ r.style.display='block'});
+$('#res').addEventListener('click',e=>{const a=e.target.closest('a[data-i]');if(!a)return;const t=a.dataset.t;go(+a.dataset.i);
+ setTimeout(()=>{const h=[...document.querySelectorAll('.card h3')].find(x=>t.indexOf(x.textContent)===0||x.textContent.indexOf(t)===0);if(h)h.scrollIntoView({block:'center'})},50)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#res').style.display='none'});
+render();
+</script>
+</body>
+</html>
